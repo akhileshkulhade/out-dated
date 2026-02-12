@@ -31,7 +31,7 @@ bash deploy.sh uninstall
 
 ---
 
-### 2️⃣ `deploy.sh` (Install / Uninstall Script)
+### `deploy.sh` (Install / Uninstall Script)
 
 ```bash
 #!/bin/bash
